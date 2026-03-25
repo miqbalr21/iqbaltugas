@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Muhammad Iqbal — Profil Profesional</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Meta -->
+  <meta name="description" content="Profil profesional Muhammad Iqbal — Frontend Developer & UI/UX Enthusiast.">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav glass">
+      <div class="logo">Muhammad Iqbal</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" aria-label="Toggle theme">🌐</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <canvas id="particle-canvas" class="particles"></canvas>
+
+      <div class="hero-inner">
+        <div class="hero-content reveal">
+          <h1 class="greeting">Halo, saya <span class="name">Muhammad Iqbal</span></h1>
+          <h2 class="typing">Saya adalah <span id="typed"></span><span class="cursor">|</span></h2>
+          <p class="lead">Menciptakan antarmuka modern dan pengalaman pengguna yang tajam, fokus pada performa dan estetika futuristik.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn primary">Lihat Proyek</a>
+            <a href="#contact" class="btn ghost">Hubungi Saya</a>
+          </div>
+        </div>
+
+        <div class="hero-quote reveal">
+          <div class="card glass hero-stats">
+            <div class="stat">
+              <h3>5+</h3>
+              <p>Tahun pengalaman</p>
+            </div>
+            <div class="stat">
+              <h3>20+</h3>
+              <p>Proyek selesai</p>
+            </div>
+            <div class="stat">
+              <h3>10</h3>
+              <p>Klien puas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h3 class="section-title reveal">Skills</h3>
+        <p class="section-desc reveal">Kemampuan teknis dan tools yang sering saya gunakan.</p>
+
+        <div class="skills-grid">
+          <div class="skill reveal">
+            <div class="skill-head">
+              <span>HTML &amp; CSS</span>
+              <span class="skill-level">90%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" data-level="90"></div>
+            </div>
+          </div>
+
+          <div class="skill reveal">
+            <div class="skill-head">
+              <span>JavaScript</span>
+              <span class="skill-level">88%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" data-level="88"></div>
+            </div>
+          </div>
+
+          <div class="skill reveal">
+            <div class="skill-head">
+              <span>Design (Figma)</span>
+              <span class="skill-level">80%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" data-level="80"></div>
+            </div>
+          </div>
+
+          <div class="skill reveal">
+            <div class="skill-head">
+              <span>React (dasar)</span>
+              <span class="skill-level">75%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" data-level="75"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h3 class="section-title reveal">Project Gallery</h3>
+        <p class="section-desc reveal">Beberapa proyek yang menonjol dengan UI modern dan performa diutamakan.</p>
+
+        <div class="projects-grid">
+          <!-- Example project cards (replace with real data/images) -->
+          <article class="project-card reveal">
+            <div class="project-media" style="background-image: linear-gradient(135deg,#071021 0%, #001427 100%);">
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h4>NextGen Dashboard</h4>
+              <p>UI dashboard futuristik untuk analytics real-time.</p>
+              <div class="project-tags">
+                <span>UI</span><span>Dashboard</span><span>Realtime</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media" style="background-image: linear-gradient(135deg,#0b1220 0%, #001a2e 100%);">
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h4>Portfolio Redesign</h4>
+              <p>Design dan implementasi portofolio interaktif.</p>
+              <div class="project-tags">
+                <span>Frontend</span><span>Animations</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media" style="background-image: linear-gradient(135deg,#061218 0%, #002233 100%);">
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h4>Micro e-Commerce</h4>
+              <p>Prototype toko online dengan checkout sederhana.</p>
+              <div class="project-tags">
+                <span>eCommerce</span><span>Prototype</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media" style="background-image: linear-gradient(135deg,#05121a 0%, #00263a 100%);">
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h4>Landing AI</h4>
+              <p>Landing page untuk produk AI dengan animasi halus.</p>
+              <div class="project-tags">
+                <span>Landing</span><span>Marketing</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h3 class="section-title reveal">Contact</h3>
+        <p class="section-desc reveal">Ingin bekerja sama atau berdiskusi? Kirim pesan singkat.</p>
+
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form glass reveal" novalidate>
+            <div class="form-row">
+              <label class="form-field">
+                <input type="text" name="name" id="name" required>
+                <span class="label">Nama</span>
+                <small class="error"></small>
+              </label>
+
+              <label class="form-field">
+                <input type="email" name="email" id="email" required>
+                <span class="label">Email</span>
+                <small class="error"></small>
+              </label>
+            </div>
+
+            <label class="form-field">
+              <textarea name="message" id="message" rows="6" required></textarea>
+              <span class="label">Pesan</span>
+              <small class="error"></small>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Kirim Pesan</button>
+              <div id="formResult" class="form-result" aria-live="polite"></div>
+            </div>
+          </form>
+
+          <div class="contact-info reveal glass">
+            <h4>Info Kontak</h4>
+            <p>Email: <a href="mailto:hi@example.com">hi@example.com</a></p>
+            <p>Lokasi: Indonesia</p>
+            <div class="socials">
+              <a href="#" aria-label="GitHub">GitHub</a>
+              <a href="#" aria-label="LinkedIn">LinkedIn</a>
+              <a href="#" aria-label="Dribbble">Dribbble</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Muhammad Iqbal — Dibuat dengan <span class="love">❤</span></p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js" defer></script>
+</body>
+</html>
